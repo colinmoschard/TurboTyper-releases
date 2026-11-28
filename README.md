@@ -8,7 +8,7 @@
 
 **Test de vitesse de frappe minimaliste, hors ligne, pour Windows.**
 
-[**Télécharger pour Windows**](https://github.com/colinmoschard/TurboTyper-releases/releases/latest) · [Installation](#installation) · [Utilisation](#utilisation)
+[**Télécharger pour Windows**](https://github.com/colinmoschard/TurboTyper-releases/releases/latest)
 
 <br />
 
