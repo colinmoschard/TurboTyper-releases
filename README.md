@@ -46,20 +46,6 @@ Quelques secondes, un texte, votre vitesse. Pas de publicité, pas de compte, pa
   </tr>
 </table>
 
-## Installation
-
-1. Télécharger `TurboTyper_<version>_x64-setup.exe` dans la [dernière release](https://github.com/colinmoschard/TurboTyper-releases/releases/latest).
-2. Le lancer. Si Windows affiche « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé), cliquer sur **Informations complémentaires**, puis **Exécuter quand même**.
-3. Suivre l'assistant : aucun droit administrateur n'est nécessaire. TurboTyper apparaît dans le menu Démarrer.
-
-Pour vérifier que le fichier téléchargé est bien l'original, comparez son empreinte SHA-256, indiquée dans les notes de chaque release, avec celle que calcule PowerShell :
-
-```powershell
-(Get-FileHash .\TurboTyper_<version>_x64-setup.exe).Hash
-```
-
-Rien d'autre à installer. WebView2, le composant d'affichage de Windows, est déjà présent sur Windows 11 ; s'il manque, l'installeur le télécharge.
-
 ## Utilisation
 
 Choisissez le mode, la langue et la durée, puis tapez : le chrono démarre à la première touche.
@@ -72,13 +58,6 @@ Choisissez le mode, la langue et la durée, puis tapez : le chrono démarre à l
 | `Ctrl` + `R`         | Recommencer avec un nouveau texte                                |
 | `F11`                | Plein écran                                                      |
 | `Échap`              | Fermer l'historique ou les paramètres                            |
-
-- **Vitesse (wpm)** : caractères justes divisés par 5, ramenés à une minute quelle que soit la durée. Une faute corrigée ne coûte que le temps perdu.
-- **Précision** : part des touches justes, corrections comprises.
-- **Mode story** : majuscules et ponctuation comptent ; une minuscule à la place d'une majuscule est une faute.
-- **Records** : le bouton « records » sous le texte affiche vos meilleurs scores du mode choisi, par langue et par durée. Chaque durée a ses propres records : un sprint de 15 s ne bat pas un record de 60 s.
-- **Historique** (horloge en haut à droite) : tous vos records, une colonne par durée, le meilleur en tête.
-- **Paramètres** (molette en haut à droite) : police, taille, curseur, départ du texte story (début ou phrase aléatoire), textes personnalisés.
 
 ## Vos données
 
