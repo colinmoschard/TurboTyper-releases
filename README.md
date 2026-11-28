@@ -6,9 +6,9 @@
 
 # TurboTyper
 
-**Test de vitesse de frappe minimaliste, hors ligne, pour Windows.**
+**Test de vitesse de frappe minimaliste offline pour Windows.**
 
-[**Télécharger pour Windows**](https://github.com/colinmoschard/TurboTyper-releases/releases/latest) · [Installation](#installation) · [Utilisation](#utilisation)
+[**Télécharger pour Windows**](https://github.com/colinmoschard/TurboTyper-releases/releases/latest)
 
 <br />
 
@@ -17,8 +17,6 @@
 </div>
 
 <br />
-
-Quelques secondes, un texte, votre vitesse. Pas de publicité, pas de compte, pas de statistiques dans tous les sens : un fond sombre, un curseur orange qui glisse sous vos doigts, et vos records.
 
 ## Ce que propose TurboTyper
 
@@ -68,11 +66,9 @@ Choisissez le mode, la langue et la durée, puis tapez : le chrono démarre à l
 | Touche               | Effet                                                            |
 | -------------------- | ---------------------------------------------------------------- |
 | `Espace`             | Mot suivant (un mot incomplet est compté comme sauté)            |
-| `Backspace`          | Efface une lettre, ou revient sur le mot précédent s'il est faux |
 | `Ctrl` + `Backspace` | Efface le mot entier                                             |
 | `Ctrl` + `R`         | Recommencer avec un nouveau texte                                |
 | `F11`                | Plein écran                                                      |
-| `Échap`              | Fermer l'historique ou les paramètres                            |
 
 - **Vitesse (wpm)** : caractères justes divisés par 5, ramenés à une minute quelle que soit la durée. Une faute corrigée ne coûte que le temps perdu.
 - **Précision** : part des touches justes, corrections comprises.
